@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<!-- Página de Portafolio - Galería de Trabajos de Valrous Studio -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- Configuración responsiva -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="">
+<meta name="author" content="">
+<link rel="icon" href="#">
+<title>Portafolio</title>
+<!-- Estilos principales -->
+<link href="css/style.css" rel="stylesheet">
+<!-- Librería de iconos -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+<!-- Fuentes -->
+<link href='https://fonts.googleapis.com/css?family=Great+Vibes' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Oswald:400,700,300' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Roboto+Condensed:400,400italic,300italic,300,700,700italic' rel='stylesheet' type='text/css'>
+<!-- Favicon -->
+<link rel="icon" href="img/Icono.jpeg" type="image/png">
+</head>
+
+<!-- Página con imagen de fondo fija -->
+<body style="background-image:url(img/bg11.jpg);background-attachment:fixed;background-size:cover;">
+
+<!-- ANIMACIÓN DE CARGA -->
+<div id="loader-wrapper">
+<div id="loader"></div>
+<div class="loader-section section-left"></div>
+<div class="loader-section section-right"></div>
+</div>
+
+<!-- MENÚ PRINCIPAL DE NAVEGACIÓN -->
+<div class="menu-outer">
+    <div class="menu-icon">
+        <!-- Icono hamburguesa -->
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+    <nav>
+        <ul>
+			<li><a href="index.html">Inicio</a></li>
+			<li><a href="peluqueria.html">Peluqueria</a></li>
+			<li><a href="uñas.html">Uñas</a></li>
+			<li><a href="portafolio.html">Portafolio</a></li>
+       </ul>
+   </nav>
+</div>
+
+<!-- Botón para cerrar menú -->
+<a class="menu-close" onClick="return true">
+    <div class="menu-icon">
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+</a>
+
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<a href="https://api.whatsapp.com/send?phone=+573132014361" class="btn-wsp" target="_blank">
+	<i class="fa fa-whatsapp icono"></i>
+</a>
+
+<!-- ICONO INSTAGRAM FIJO -->
+<div class="fixedcallicon">
+	<i class="fa fa-instagram"></i><span class="hide">valroustudio</span>
+</div>
+
+<!-- CONTENEDOR PRINCIPAL -->
+<div class="container">
+
+<!-- SECCIÓN HEADER CON LOGO Y TÍTULO -->
+<div class="logoarea">
+<div class="intro">
+		<!-- Título principal con animaciones -->
+		<h1>
+			<span class="smaller wow zoomIn" data-wow-duration="2s" data-wow-delay="0.5">💅 Domicilios en Toda Bogotá 💖</span>
+			<span class="big wow pulse" data-wow-duration="1s" data-wow-delay="0s">Valrous Studio</span>
+			<span class="small wow fadeIn" data-wow-duration="2s" data-wow-delay="0.5s">- PORTAFOLIO -</span>
+		</h1>
+	</div>
+</div>
+
+<!-- SECCIÓN GALERÍA DE IMÁGENES -->
+<div class="pagearea">
+	<!-- Título de la galería -->
+	<h1 class="page-headline">GALERIA DE IMAGENES</h1>
+	<i class="iconstartitle textmagenta fa fa-star"></i>
+	
+	<!-- Galería con diseño masonry (albañilería) -->
+	<div class="gallery">
+		<!-- Imagen 1 -->
+		<div class="image-container">
+			<img src="img/1.jpeg">
+		</div>
+		<!-- Imagen 2 -->
+		<div class="image-container">
+			<img src="img/2.jpeg">
+		</div>
+		<!-- Imagen 3 - Más alta -->
+		<div class="image-container tall">
+			<img src="img/3.jpeg">
+		</div>
+		<!-- Imagen 4 -->
+		<div class="image-container">
+			<img src="img/4.jpeg">
+		</div>
+		<!-- Imagen 5 -->
+		<div class="image-container">
+			<img src="img/5.jpeg">
+		</div>
+		<!-- Imagen 6 - Más alta -->
+		<div class="image-container tall">
+			<img src="img/6.jpeg">
+		</div>
+		<!-- Imagen 7 -->
+		<div class="image-container">
+			<img src="img/7.jpeg">
+		</div>
+		<!-- Imagen 8 -->
+		<div class="image-container">
+			<img src="img/8.jpeg">
+		</div>
+	</div>
+
+	<!-- Modal para mostrar imágenes en grande -->
+	<div id="imageModal" class="modal">
+		<!-- Botón para cerrar el modal -->
+		<span class="close">&times;</span>
+		<!-- Imagen que se muestra en el modal -->
+		<img class="modal-content" id="modalImage">
+	</div>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="clearfix"></div>
+<footer class="footer">
+<div class="container">
+	<!-- Información de copyright -->
+	<div class="pull-left">
+		&copy; Copyright 2025. Todos los derechos reservados. Creado por Camilo Sánchez.
+	</div>	
+	<div class="pull-right"> 
+	</div>
+	<div class="clearfix"></div>
+</div>
+</footer>	
+
+<!-- SCRIPTS -->
+<!-- jQuery -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<!-- Scroll personalizado -->
+<script src="js/nicescroll.js"></script>
+<!-- Funciones comunes -->
+<script src="js/common.js"></script>
+</body>
+</html>
